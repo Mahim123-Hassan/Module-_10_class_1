@@ -7,12 +7,83 @@ class Home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        title: Text("fecbook"),
         centerTitle: true,
-        title: Text("Fecbook"),
-        backgroundColor: Colors.deepPurple,
+        backgroundColor: Colors.blue,
       ),
-      body: Center(
-        child: Container(height: 150, width: 150, color: Colors.blue),
+
+      body: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Row(
+          children: [
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(width: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(height: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(height: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(height: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(height: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            SizedBox(height: 30),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+            Text(
+              "This is Body",
+              style: TextStyle(fontSize: 30, color: Colors.red),
+            ),
+          ],
+        ),
       ),
     );
   }
